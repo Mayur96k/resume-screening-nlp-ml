@@ -1,0 +1,11 @@
+{
+  "rows_raw": 962,
+  "rows_unique": 166,
+  "duplicates_removed": 796,
+  "categories": 25,
+  "best_model": "Linear SVM",
+  "cv_accuracy": 0.8738,
+  "cv_f1_macro": 0.8379,
+  "accuracy_with_duplicates_leaky": 0.9917,
+  "cv": "StratifiedKFold(n_splits=3, shuffle=True, random_state=42)"
+}
